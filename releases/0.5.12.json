@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "source_sha": "3837973bfba5d964a10556648475bd406673ac10",
+  "qualification_run_id": "51216438498",
+  "qualification_url": "https://github.com/zocomputer/hostagent/actions/runs/51216438498",
+  "cli_version": "0.5.12",
+  "sdk_version": "0.1.9",
+  "node": "v26.15.1",
+  "packages": [
+    {
+      "name": "zo-cloud",
+      "version": "0.1.9",
+      "file": "zo-cloud-0.1.9.tgz",
+      "sha256": "077ba900c903361f1ef03a6c6a00511f8d31342cc1264d5332c2b938d20e910c",
+      "integrity": "sha512-QDX0G3w617/R3mCiZiiSCC0Eb8v/FPIKY2s1WCMIFPlEDSg2uWL9huuU4Jfazj1HGJaQb51ATICzbujEz8/T9g=="
+    },
+    {
+      "name": "@zocomputer/cli",
+      "version": "0.5.12",
+      "file": "zocomputer-cli-0.5.12.tgz",
+      "sha256": "fc5b8ed0bebe65417d40593769dc9ad51a773d77370dcb0a15aab152575548b9",
+      "integrity": "sha512-Ww8d/bDMgWWZAPtoa+iK+Mc+KIlc2/dX1XCRjLPVzkqUWt367WR37vtYpaKjTv3Lbzu3g4cm2U57T3Nhr4bBjg=="
+    }
+  ],
+  "binaries": [
+    {
+      "schema_version": 1,
+      "installer_sha256": "eef5a5ba9fd0c9e0cfe597e6adbee1145d3253d5f1ad65c4d6e5a62a15059147",
+      "source_sha": "3837973bfba5d964a10556648475bd406673ac10",
+      "cli_version": "0.5.12",
+      "sdk_version": "0.1.9",
+      "node": "v26.15.1",
+      "target": "darwin-arm64",
+      "esbuild": "0.28.2",
+      "file": "zo-0.5.12-darwin-arm64.tar.gz",
+      "sha256": "9ebffddeba14a984db6c504b77d027052fa558213392254d1fd4c5d8ca51b1c6",
+      "size": 45211065,
+      "requirements": {
+        "macos": "15"
+      },
+      "signing": {
+        "kind": "developer-id",
+        "team_id": "C8HFK26MUS",
+        "notarization_id": "dbf56321-12fb-4df4-8614-f653d4373497",
+        "status": "Accepted"
+      }
+    },
+    {
+      "schema_version": 1,
+      "installer_sha256": "eef5a5ba9fd0c9e0cfe597e6adbee1145d3253d5f1ad65c4d6e5a62a15059147",
+      "source_sha": "3837973bfba5d964a10556648475bd406673ac10",
+      "cli_version": "0.5.12",
+      "sdk_version": "0.1.9",
+      "node": "v26.15.1",
+      "target": "darwin-x64",
+      "esbuild": "0.28.2",
+      "file": "zo-0.5.12-darwin-x64.tar.gz",
+      "sha256": "4c848c8bbdf5d0c10265d1a1b7c2806e714d574337f7c9dc66cb848a6372c497",
+      "size": 46808599,
+      "requirements": {
+        "macos": "15"
+      },
+      "signing": {
+        "kind": "developer-id",
+        "team_id": "C8HFK26MUS",
+        "notarization_id": "2221f10e-508e-4d55-b54e-898866bfa601",
+        "status": "Accepted"
+      }
+    },
+    {
+      "schema_version": 1,
+      "installer_sha256": "eef5a5ba9fd0c9e0cfe597e6adbee1145d3253d5f1ad65c4d6e5a62a15059147",
+      "source_sha": "3837973bfba5d964a10556648475bd406673ac10",
+      "cli_version": "0.5.12",
+      "sdk_version": "0.1.9",
+      "node": "v26.15.1",
+      "target": "linux-arm64",
+      "esbuild": "0.28.2",
+      "file": "zo-0.5.12-linux-arm64.tar.gz",
+      "sha256": "ff3021c08fdb60405bb9f3dbec6ae89bf5cd64ad40b3497f7de637c5dd76e762",
+      "size": 48129565,
+      "requirements": {
+        "glibc": "2.35"
+      },
+      "signing": {
+        "kind": "none"
+      }
+    },
+    {
+      "schema_version": 1,
+      "installer_sha256": "eef5a5ba9fd0c9e0cfe597e6adbee1145d3253d5f1ad65c4d6e5a62a15059147",
+      "source_sha": "3837973bfba5d964a10556648475bd406673ac10",
+      "cli_version": "0.5.12",
+      "sdk_version": "0.1.9",
+      "node": "v26.15.1",
+      "target": "linux-x64",
+      "esbuild": "0.28.2",
+      "file": "zo-0.5.12-linux-x64.tar.gz",
+      "sha256": "7376609e731f6b48d47f5f4efc98c28229099b86ef1fcd1dad6d420326ad3f61",
+      "size": 48880512,
+      "requirements": {
+        "glibc": "2.35"
+      },
+      "signing": {
+        "kind": "none"
+      }
+    }
+  ],
+  "installer_sha256": "eef5a5ba9fd0c9e0cfe597e6adbee1145d3253d5f1ad65c4d6e5a62a15059147"
+}
